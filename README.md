@@ -275,6 +275,7 @@
 ### Art & Design
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [Almighty 3D](https://almighty.you/mcp) | Keyless Streamable HTTP MCP API for 3D game asset pipelines, format specs, engine import code, and public 3D gallery search | No | Yes |
 | [Art Institute of Chicago](https://api.artic.edu/docs/) | Art | No | Yes |
 | [Art Search](https://artsearch.io) | Search and discover art with semantic AI search | `apiKey` | Yes |
 | [ColorMagic](https://colormagic.app/api) | Color Palette Generator | No | Yes |
