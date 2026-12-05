@@ -1629,6 +1629,7 @@
 | [COVID-19 Tracker Canada](https://api.covid19tracker.ca/docs/1.0/overview) | Details on Covid-19 cases across Canada | No | Unknown |
 | [COVID-19 Tracker Sri Lanka](https://www.hpb.health.gov.lk/en/api-documentation) | Provides situation of the COVID-19 patients reported in Sri Lanka | No | Unknown |
 | [Dataflow Kit COVID-19](https://covid-19.dataflowkit.com) | COVID-19 live statistics into sites per hour | No | Unknown |
+| [EDmedPrices](https://edmedprices.com/assistants) | US self-pay cash prices for ED medications (sildenafil, tadalafil, Viagra, Cialis) across online clinics and pharmacies, ranked per dose | No | Yes |
 | [FoodData Central](https://fdc.nal.usda.gov/) | National Nutrient Database for Standard Reference | `apiKey` | Unknown |
 | [GLPcompare](https://glpcompare.co/partners) | Live US self-pay cash prices for GLP-1 medications across telehealth sellers and pharmacies, dated and ranked per 30 days | No | Yes |
 | [Healthcare.gov](https://www.healthcare.gov/developers/) | Educational content about the US Health Insurance Marketplace | No | Unknown |
