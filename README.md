@@ -2555,6 +2555,7 @@
 | [PlateAPI](https://plateapi.com.au) | Australian vehicle registration plate lookup API. Send a plate and state, get year, make, model, body, and engine back as JSON. All 8 states and territories | `apiKey` | No |
 | [REFUGE Restrooms](https://www.refugerestrooms.org/api/docs/#!/restrooms) | Provides safe restroom access for transgender, intersex and gender nonconforming individuals | No | Unknown |
 | [Road511](https://road511.com) | Unified traffic data from 65 US/CA jurisdictions: events, cameras, signs, bridges, truck routes | `apiKey` | Yes |
+| [Roboride.cc](https://roboride.cc/data) | Global robotaxi coverage, airport curbside pickup rules, transfer fares & Streamable HTTP MCP | No | Yes |
 | [Sabre for Developers](https://developer.sabre.com/guides/travel-agency/quickstart/getting-started-in-travel) | Travel Search - Limited usage | `apiKey` | Unknown |
 | [Schiphol Airport](https://developer.schiphol.nl/) | Schiphol | `apiKey` | Unknown |
 | [SkyLink](https://skylinkapi.com) | ADS-B aircraft positions, flight status, METAR and TAF weather, NOTAMs and airport data in one versioned REST API | `apiKey` | No |
